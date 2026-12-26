@@ -1,0 +1,8 @@
+test,role,H0,H1,tail,n,df,alpha,statistic_type,statistic,critical_low,critical_high,p_value,decision
+One-proportion Z-test: high-cost share,"confirmatory, on the test set",p = 0.25,p ≠ 0.25,two-sided,268,,0.05,z,0.8464147390303183,-1.9599639845400545,1.959963984540054,0.39732141903557106,Fail to reject H0
+"Two-proportion Z-test: smoking rate, male vs female","confirmatory, on the test set",p₁ = p₂,p₁ ≠ p₂,two-sided,125 + 143,,0.05,z,0.8856220885753912,-1.9599639845400545,1.959963984540054,0.3758212047098276,Fail to reject H0
+"Two-proportion Z-test: high-cost share, smokers vs non-smokers","confirmatory, on the test set",p₁ = p₂,p₁ > p₂,right,60 + 208,,0.05,z,14.041179275436868,-inf,1.644853626951472,4.3624295776829266e-45,Reject H0
+Chi-square independence: smoker x sex,"confirmatory, on the test set",smoker and sex are independent,they are associated,right,268,1,0.05,χ²,0.7843264837726376,-inf,3.8414588206941205,0.3758212047098275,Fail to reject H0
+Chi-square independence: smoker x region,"confirmatory, on the test set",smoker and region are independent,they are associated,right,268,3,0.05,χ²,0.9555771575842,-inf,7.8147279032511765,0.8119991765322674,Fail to reject H0
+Chi-square independence: sex x region,"confirmatory, on the test set",sex and region are independent,they are associated,right,268,3,0.05,χ²,5.950072776561894,-inf,7.8147279032511765,0.11406472080663776,Fail to reject H0
+Chi-square goodness of fit: region,"confirmatory, on the test set",each region has a 25% share,at least one share differs,right,268,3,0.05,χ²,3.194029850746269,-inf,7.8147279032511765,0.36266610979444985,Fail to reject H0
