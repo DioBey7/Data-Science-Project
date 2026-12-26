@@ -1,0 +1,8 @@
+test,role,H0,H1,tail,n,df,alpha,statistic_type,statistic,critical_low,critical_high,p_value,decision
+One-sample Z-test: mean charges,"confirmatory, on the test set","μ = 13,000","μ ≠ 13,000",two-sided,268,,0.05,z,1.5332906344939263,-1.9599639845400545,1.959963984540054,0.12520426115760974,Fail to reject H0
+"One-sample t-test: mean charges, small sample","exploratory, on 20 training rows","μ = 13,000","μ ≠ 13,000",two-sided,20,19,0.05,t,0.4390090284462,-2.09302405440831,2.0930240544083087,0.6656068052416219,Fail to reject H0
+"F-test: variance of charges, smoker yes vs no","confirmatory, on the test set",σ₁² = σ₂²,σ₁² ≠ σ₂²,two-sided,60 + 208,"59, 207",0.05,F,4.475165761821875,0.6465935782120474,1.4745397222898928,1.2963658604654804e-15,Reject H0
+"F-test: variance of log(charges), smoker yes vs no","confirmatory, on the test set",σ₁² = σ₂²,σ₁² ≠ σ₂²,two-sided,60 + 208,"59, 207",0.05,F,0.26115534655249395,0.6465935782120474,1.4745397222898928,2.5253431031857534e-08,Reject H0
+"F-test: variance of charges, sex male vs female","confirmatory, on the test set",σ₁² = σ₂²,σ₁² ≠ σ₂²,two-sided,125 + 143,"124, 142",0.05,F,1.1781478479427936,0.7088131454911384,1.4051622772709096,0.34387110311610825,Fail to reject H0
+"Two-sample t-test (Welch): charges, smoker yes vs no","confirmatory, on the test set",μ₁ = μ₂,μ₁ > μ₂,right,60 + 208,66.8,0.05,t,17.033659213829456,-inf,1.6679959202517416,2.669134872446456e-26,Reject H0
+"Two-sample t-test (pooled): charges, sex male vs female","confirmatory, on the test set",μ₁ = μ₂,μ₁ ≠ μ₂,two-sided,125 + 143,266,0.05,t,0.9589177573235496,-1.9689223241414544,1.9689223241414542,0.3384709502416407,Fail to reject H0
